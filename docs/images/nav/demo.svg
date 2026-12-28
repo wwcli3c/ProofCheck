@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 84" width="400" height="84" role="img" aria-label="Demo. See an inspection">
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}.m{font-family:Consolas,"SF Mono",Menlo,monospace}.ar{animation:ar 1.600s ease-in-out infinite alternate}@keyframes ar{to{transform:translateX(6px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="c"><rect width="400" height="84" rx="14"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset=".45" stop-color="#0b1020"/><stop offset="1" stop-color="#141e44"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="400" height="84" fill="url(#bg)"/>
+<rect x="1.500" y="1.500" width="397" height="81" rx="13" fill="none" stroke="#5ea1ff" stroke-opacity=".5" stroke-width="3"/><rect x="22" y="22" width="6" height="40" rx="3" fill="#5ea1ff"/><text x="46" y="39" font-size="23" font-weight="700" fill="#f4f7ff">Demo</text><text x="46" y="63" font-size="16.500" fill="#a5b4d6">See an inspection</text><path class="ar" d="M358 32 l10 10 l-10 10" fill="none" stroke="#5ea1ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
