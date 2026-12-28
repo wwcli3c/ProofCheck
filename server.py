@@ -18,6 +18,7 @@ import sys
 import tempfile
 import threading
 import time
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, unquote
@@ -62,12 +63,18 @@ def now():
     return datetime.now(timezone.utc).isoformat(timespec='seconds')
 
 
+@contextmanager
 def db():
+    """Yield a connection: commit on success, roll back on error, always close."""
     c = sqlite3.connect(DB_PATH, timeout=15)
-    c.row_factory = sqlite3.Row
-    c.execute('PRAGMA busy_timeout=15000')
-    c.execute('PRAGMA foreign_keys=ON')
-    return c
+    try:
+        c.row_factory = sqlite3.Row
+        c.execute('PRAGMA busy_timeout=15000')
+        c.execute('PRAGMA foreign_keys=ON')
+        with c:
+            yield c
+    finally:
+        c.close()
 
 
 def initialize_db():
